@@ -1,0 +1,1 @@
+bf3997f0b99f0ba8a4158bef1b2e395168a9398dd97081c561cbdf35a3c19479  upgrade-assistant_0.1.1-beta_amd64.deb

@@ -1,48 +1,44 @@
 #!/usr/bin/env bash
-# Script d'installation de Upgrade (distribution binaire .deb)
+# Script d'installation de Upgrade (distribution binaire .deb + vérification SHA-256)
 # Copyright (c) 2026 eminaux // 2026
 set -euo pipefail
 
 REPO="eminauxbjk-gif/upgrade-assistant-dist"
-DIRECT_URL="https://github.com/${REPO}/releases/latest/download/upgrade-assistant_0.1.0-beta_amd64.deb"
-API_URL="https://api.github.com/repos/${REPO}/releases/latest"
+DEB_NAME="upgrade-assistant_0.1.1-beta_amd64.deb"
+BASE_URL="https://github.com/${REPO}/releases/latest/download"
+DEB_URL="${BASE_URL}/${DEB_NAME}"
+SUMS_URL="${BASE_URL}/SHA256SUMS.txt"
+
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
-echo "=== Upgrade — Installation binaire (eminaux // 2026) ==="
+echo "=== Upgrade v0.1.1-beta — Installation binaire (eminaux // 2026) ==="
 
-resolve_url() {
+download_file() {
+  local url="$1"
+  local dest="$2"
   if command -v curl >/dev/null 2>&1; then
-    if curl -fsIL "$DIRECT_URL" >/dev/null 2>&1; then
-      echo "$DIRECT_URL"
-      return 0
-    fi
-    curl -fsSL "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true
+    curl -fsSL "$url" -o "$dest"
   elif command -v wget >/dev/null 2>&1; then
-    if wget -q --spider "$DIRECT_URL" >/dev/null 2>&1; then
-      echo "$DIRECT_URL"
-      return 0
-    fi
-    wget -qO- "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true
+    wget -qO "$dest" "$url"
   else
     echo "Erreur : curl ou wget est requis." >&2
     return 1
   fi
 }
 
-DL_URL="$(resolve_url)"
-if [[ -z "${DL_URL:-}" ]]; then
-  echo "Aucun paquet .deb publié trouvé dans les Releases de ${REPO}." >&2
-  exit 1
-fi
+DEB_PATH="${TMP_DIR}/${DEB_NAME}"
+SUMS_PATH="${TMP_DIR}/SHA256SUMS.txt"
 
-DEB_PATH="${TMP_DIR}/$(basename "$DL_URL")"
-echo "Téléchargement de ${DL_URL}..."
-if command -v curl >/dev/null 2>&1; then
-  curl -fL "$DL_URL" -o "$DEB_PATH"
-else
-  wget -O "$DEB_PATH" "$DL_URL"
-fi
+echo "Téléchargement de ${DEB_NAME} et SHA256SUMS.txt..."
+download_file "$DEB_URL" "$DEB_PATH"
+download_file "$SUMS_URL" "$SUMS_PATH"
+
+echo "Vérification de l'intégrité SHA-256..."
+(
+  cd "$TMP_DIR"
+  sha256sum -c SHA256SUMS.txt
+)
 
 echo "Installation via apt/dpkg..."
 if command -v apt >/dev/null 2>&1; then

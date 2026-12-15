@@ -1,6 +1,6 @@
-# Upgrade v0.1.0-beta — Assistant de bureau incarné (Linux)
+# Upgrade v0.1.1-beta — Assistant de bureau incarné (Linux)
 
-> **Version binaire gratuite à l'usage personnel, code source fermé et propriétaire.**
+> **Version binaire gratuite à l'usage personnel, code source fermé et propriétaire (PySide6 / LGPL).**
 
 Upgrade est un assistant de bureau Linux (X11 / Linux Mint / Ubuntu / Debian) incarnant le Mécamorphe Galvanique :
 - Moteur physique 2D 60 FPS et calques SVG Ben 10 Classic.
@@ -19,18 +19,15 @@ Page des Releases : <https://github.com/eminauxbjk-gif/upgrade-assistant-dist/re
 curl -fsSL https://raw.githubusercontent.com/eminauxbjk-gif/upgrade-assistant-dist/main/install.sh | bash
 ```
 
-Ou depuis un clone / téléchargement du script :
-
-```bash
-chmod +x install.sh && ./install.sh
-```
+Le script télécharge `upgrade-assistant_0.1.1-beta_amd64.deb` ainsi que `SHA256SUMS.txt`, vérifie l'empreinte SHA-256 avant installation, installe le paquet, configure `~/.config/autostart/upgrade-assistant.desktop` et lance Upgrade en arrière-plan.
 
 ### Option 2 — Téléchargement direct du paquet `.deb`
 
-Téléchargez `upgrade-assistant_0.1.0-beta_amd64.deb` depuis la [dernière Release](https://github.com/eminauxbjk-gif/upgrade-assistant-dist/releases/latest), puis installez-le :
+Téléchargez `upgrade-assistant_0.1.1-beta_amd64.deb` et `SHA256SUMS.txt` depuis la [dernière Release](https://github.com/eminauxbjk-gif/upgrade-assistant-dist/releases/latest), vérifiez le hash puis installez :
 
 ```bash
-sudo apt install ./upgrade-assistant_0.1.0-beta_amd64.deb
+sha256sum -c SHA256SUMS.txt
+sudo apt install ./upgrade-assistant_0.1.1-beta_amd64.deb
 upgrade-assistant
 ```
 
@@ -40,10 +37,19 @@ Les données locales sont stockées dans `~/.local/share/upgrade-assistant/` (ou
 - `.env` : renseigner `GEMINI_API_KEY=...` (optionnel si Ollama local est actif).
 - `models/vosk-model-small-fr-0.22/` : modèle vocal français Vosk (optionnel).
 
-## Licence & Mentions légales
+## Vie privée et données
+
+- **Agent Vision** : lorsqu'il est déclenché, le module Vision capture l'écran et l'envoie à l'API **Google Gemini** pour analyser l'interface.
+- **Clé API personnelle** : l'utilisateur fournit sa propre clé `GEMINI_API_KEY` dans `~/.local/share/upgrade-assistant/.env` (aucune clé n'est fournie ou stockée par l'auteur).
+- **Contrôle souris / clavier** : les actions à l'écran passent par `xdotool`, protégées par des tiers de sécurité et un arrêt d'urgence global sur la touche `Échap`.
+- **Recommandation** : par sécurité, n'utilisez pas l'agent Vision sur des écrans contenant des mots de passe, données bancaires ou informations confidentielles sensibles.
+
+## Licence, Contact & Mentions légales
 
 Distribué sous licence propriétaire stricte — voir [LICENSE](LICENSE) et [NOTICE.txt](NOTICE.txt).
 Usage personnel uniquement. Copie, modification, décompilation, rétro-ingénierie, redistribution, revente et entraînement d'IA interdits.
+
+Pour toute demande de licence commerciale ou signalement : ouvrir une Issue sur <https://github.com/eminauxbjk-gif/upgrade-assistant-dist/issues>.
 
 > **Avertissement (Projet fan)** : Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires respectifs. Ce projet est une création personnelle à but non lucratif, distribué sans garantie.
 
