@@ -4,21 +4,33 @@
 set -euo pipefail
 
 REPO="eminauxbjk-gif/upgrade-assistant-dist"
+DIRECT_URL="https://github.com/${REPO}/releases/latest/download/upgrade-assistant_0.1.0-beta_amd64.deb"
 API_URL="https://api.github.com/repos/${REPO}/releases/latest"
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
 echo "=== Upgrade — Installation binaire (eminaux // 2026) ==="
 
-if command -v curl >/dev/null 2>&1; then
-  DL_URL="$(curl -fsSL "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true)"
-elif command -v wget >/dev/null 2>&1; then
-  DL_URL="$(wget -qO- "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true)"
-else
-  echo "Erreur : curl ou wget est requis." >&2
-  exit 1
-fi
+resolve_url() {
+  if command -v curl >/dev/null 2>&1; then
+    if curl -fsIL "$DIRECT_URL" >/dev/null 2>&1; then
+      echo "$DIRECT_URL"
+      return 0
+    fi
+    curl -fsSL "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true
+  elif command -v wget >/dev/null 2>&1; then
+    if wget -q --spider "$DIRECT_URL" >/dev/null 2>&1; then
+      echo "$DIRECT_URL"
+      return 0
+    fi
+    wget -qO- "$API_URL" | grep -oE 'https://[^"]+\.deb' | head -n 1 || true
+  else
+    echo "Erreur : curl ou wget est requis." >&2
+    return 1
+  fi
+}
 
+DL_URL="$(resolve_url)"
 if [[ -z "${DL_URL:-}" ]]; then
   echo "Aucun paquet .deb publié trouvé dans les Releases de ${REPO}." >&2
   exit 1

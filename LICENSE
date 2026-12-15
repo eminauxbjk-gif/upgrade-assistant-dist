@@ -1,23 +1,33 @@
-Copyright (c) 2026 eminaux // 2026
-Tous droits réservés (All Rights Reserved).
+Copyright (c) 2026 eminaux. All rights reserved.
 
 LICENCE PROPRIÉTAIRE / FREEWARE — UPGRADE ASSISTANT (BINAIRE COMPILÉ)
 
-1. Octroi de licence :
-   L'auteur (eminaux) accorde à l'utilisateur final un droit d'utilisation gratuit,
-   personnel, non exclusif et non transférable du logiciel compilé « Upgrade »
-   (ci-après « le Logiciel »).
+1. Propriété intellectuelle :
+   Le logiciel « Upgrade » (ci-après « le Logiciel »), incluant le binaire compilé,
+   les ressources graphiques, les marques et la documentation associée, est la
+   propriété exclusive de eminaux. Le code source reste strictement confidentiel,
+   propriétaire, et n'est pas distribué.
 
-2. Restrictions strictes :
-   Il est formellement interdit de :
-   - copier, redistribuer, publier ou sous-licencier le Logiciel sans accord écrit
-     préalable de l'auteur ;
-   - modifier, adapter, traduire, décompiler, désassembler ou pratiquer toute
-     ingénierie inverse sur le binaire du Logiciel ;
-   - vendre, louer, monétiser ou exploiter le Logiciel à des fins commerciales
-     sans contrat écrit préalable avec l'auteur.
+2. Octroi de licence (usage personnel uniquement) :
+   L'auteur accorde à l'utilisateur final un droit personnel, gratuit, non exclusif,
+   non transférable et révocable d'installer et d'utiliser le Logiciel compilé
+   à des fins strictement personnelles.
 
-3. Absence de garantie :
-   Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte. L'auteur
-   ne pourra en aucun cas être tenu responsable de tout dommage direct ou
-   indirect résultant de l'utilisation ou de l'impossibilité d'utiliser le Logiciel.
+3. Restrictions absolues :
+   Sauf autorisation écrite préalable et explicite de eminaux, il est
+   formellement interdit de :
+   - copier, cloner, republier, miroiter ou redistribuer le Logiciel sous quelque
+     forme que ce soit ;
+   - modifier, adapter, patcher, traduire ou créer des œuvres dérivées du Logiciel ;
+   - décompiler, désassembler, décoder, extraire le code ou pratiquer toute forme
+     de rétro-ingénierie sur le binaire du Logiciel ;
+   - vendre, louer, sous-licencier, monétiser ou exploiter le Logiciel à des fins
+     commerciales ou professionnelles (SaaS, prestation, intégration produit) ;
+   - utiliser le Logiciel, ses sorties binaires ou ses ressources pour entraîner,
+     affiner ou alimenter des modèles d'intelligence artificielle ou d'apprentissage
+     automatique.
+
+4. Absence de garantie :
+   Le Logiciel est fourni « en l'état », sans garantie expresse ou implicite.
+   En aucun cas eminaux ne saurait être tenu responsable de tout dommage direct ou
+   indirect découlant de l'installation ou de l'utilisation du Logiciel.
