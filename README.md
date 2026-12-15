@@ -11,19 +11,19 @@ Upgrade est un assistant de bureau Linux (X11 / Linux Mint / Ubuntu / Debian) in
 
 ## Installation
 
-Page des Releases : <https://github.com/eminauxbjk-gif/upgrade-assistant-dist/releases>
+Page des Releases : <https://github.com/eminauxbjk-gif/upgrade-assistant-public/releases>
 
 ### Option 1 — En une commande via `install.sh` (Ubuntu / Linux Mint / Debian `amd64`)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/eminauxbjk-gif/upgrade-assistant-dist/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/eminauxbjk-gif/upgrade-assistant-public/main/install.sh | bash
 ```
 
 Le script télécharge `upgrade-assistant_0.1.1-beta_amd64.deb` ainsi que `SHA256SUMS.txt`, vérifie l'empreinte SHA-256 avant installation, installe le paquet, configure `~/.config/autostart/upgrade-assistant.desktop` et lance Upgrade en arrière-plan.
 
 ### Option 2 — Téléchargement direct du paquet `.deb`
 
-Téléchargez `upgrade-assistant_0.1.1-beta_amd64.deb` et `SHA256SUMS.txt` depuis la [dernière Release](https://github.com/eminauxbjk-gif/upgrade-assistant-dist/releases/latest), vérifiez le hash puis installez :
+Téléchargez `upgrade-assistant_0.1.1-beta_amd64.deb` et `SHA256SUMS.txt` depuis la [dernière Release](https://github.com/eminauxbjk-gif/upgrade-assistant-public/releases/latest), vérifiez le hash puis installez :
 
 ```bash
 sha256sum -c SHA256SUMS.txt
@@ -49,7 +49,7 @@ Les données locales sont stockées dans `~/.local/share/upgrade-assistant/` (ou
 Distribué sous licence propriétaire stricte — voir [LICENSE](LICENSE) et [NOTICE.txt](NOTICE.txt).
 Usage personnel uniquement. Copie, modification, décompilation, rétro-ingénierie, redistribution, revente et entraînement d'IA interdits.
 
-Pour toute demande de licence commerciale ou signalement : ouvrir une Issue sur <https://github.com/eminauxbjk-gif/upgrade-assistant-dist/issues>.
+Pour toute demande de licence commerciale ou signalement : ouvrir une Issue sur <https://github.com/eminauxbjk-gif/upgrade-assistant-public/issues>.
 
 > **Avertissement (Projet fan)** : Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires respectifs. Ce projet est une création personnelle à but non lucratif, distribué sans garantie.
 

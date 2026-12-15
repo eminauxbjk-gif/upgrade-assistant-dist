@@ -3,7 +3,7 @@
 # Copyright (c) 2026 eminaux // 2026
 set -euo pipefail
 
-REPO="eminauxbjk-gif/upgrade-assistant-dist"
+REPO="eminauxbjk-gif/upgrade-assistant-public"
 DEB_NAME="upgrade-assistant_0.1.1-beta_amd64.deb"
 BASE_URL="https://github.com/${REPO}/releases/latest/download"
 DEB_URL="${BASE_URL}/${DEB_NAME}"
