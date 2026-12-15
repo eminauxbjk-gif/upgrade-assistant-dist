@@ -1,0 +1,9 @@
+NOTICE — MENTIONS LÉGALES & PROJET FAN
+
+Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery
+ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires
+respectifs. Ce projet est une création personnelle à but non lucratif,
+distribué sans garantie.
+
+Code binaire et création logicielle : Copyright (c) 2026 eminaux // 2026.
+Tous droits réservés sur le logiciel compilé — voir LICENSE.

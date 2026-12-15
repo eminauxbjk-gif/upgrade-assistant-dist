@@ -40,10 +40,12 @@ Les données locales sont stockées dans `~/.local/share/upgrade-assistant/` (ou
 - `.env` : renseigner `GEMINI_API_KEY=...` (optionnel si Ollama local est actif).
 - `models/vosk-model-small-fr-0.22/` : modèle vocal français Vosk (optionnel).
 
-## Licence
+## Licence & Mentions légales
 
-Distribué sous licence propriétaire stricte — voir [LICENSE](LICENSE).
+Distribué sous licence propriétaire stricte — voir [LICENSE](LICENSE) et [NOTICE.txt](NOTICE.txt).
 Usage personnel uniquement. Copie, modification, décompilation, rétro-ingénierie, redistribution, revente et entraînement d'IA interdits.
+
+> **Avertissement (Projet fan)** : Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires respectifs. Ce projet est une création personnelle à but non lucratif, distribué sans garantie.
 
 ---
 
