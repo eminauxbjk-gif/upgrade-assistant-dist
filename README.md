@@ -1,4 +1,4 @@
-# Upgrade v0.3.0 — Assistant de bureau incarné (Distribution binaire)
+# Upgrade v0.1.0-beta — Assistant de bureau incarné (Distribution binaire)
 
 Application Linux native compilée (Nuitka C) incarnant le Mécamorphe Galvanique **Upgrade** :
 - Moteur physique 2D 60 FPS, rig vectoriel et calques SVG Ben 10 Classic.
@@ -13,7 +13,7 @@ Application Linux native compilée (Nuitka C) incarnant le Mécamorphe Galvaniqu
 ### Option 1 — Via le paquet `.deb` (Ubuntu / Linux Mint / Debian amd64)
 
 ```bash
-sudo apt install ./upgrade-assistant_0.3.0_amd64.deb
+sudo apt install ./upgrade-assistant_0.1.0-beta_amd64.deb
 upgrade-assistant
 ```
 
