@@ -40,4 +40,23 @@ else
   sudo dpkg -i "$DEB_PATH" || sudo apt-get install -f -y
 fi
 
-echo "Installation terminée ! Lancez 'upgrade-assistant' ou utilisez le menu Applications."
+# Démarrage automatique de session utilisateur (~/.config/autostart)
+AUTOSTART_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/autostart"
+mkdir -p "$AUTOSTART_DIR"
+cat <<'EOF' > "${AUTOSTART_DIR}/upgrade-assistant.desktop"
+[Desktop Entry]
+Type=Application
+Name=Upgrade
+Comment=Assistant de bureau Upgrade
+Exec=/usr/local/bin/upgrade-assistant
+Terminal=false
+X-GNOME-Autostart-enabled=true
+EOF
+
+# Lancement détaché en arrière-plan si une session graphique est active
+if [[ -n "${DISPLAY:-}" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+  echo "Lancement d'Upgrade en arrière-plan..."
+  /usr/local/bin/upgrade-assistant || true
+fi
+
+echo "Installation terminée ! Upgrade démarrera automatiquement à chaque session graphique."
