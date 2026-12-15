@@ -1,27 +1,23 @@
-Copyright (c) 2026 eminaux. Tous droits réservés / All rights reserved.
+Copyright (c) 2026 eminaux // 2026
+Tous droits réservés (All Rights Reserved).
 
-LICENCE LOGICIELLE PROPRIÉTAIRE (FREEWARE — USAGE PERSONNEL)
+LICENCE PROPRIÉTAIRE / FREEWARE — UPGRADE ASSISTANT (BINAIRE COMPILÉ)
 
-1. Octroi de licence
-L'auteur (eminaux) vous accorde une licence gratuite, personnelle, non exclusive,
-non transférable et révocable vous autorisant à télécharger, installer et utiliser
-le logiciel Upgrade (« le Logiciel ») sous forme binaire uniquement à des fins
-personnelles et non commerciales.
+1. Octroi de licence :
+   L'auteur (eminaux) accorde à l'utilisateur final un droit d'utilisation gratuit,
+   personnel, non exclusif et non transférable du logiciel compilé « Upgrade »
+   (ci-après « le Logiciel »).
 
-2. Restrictions
-Le code source du Logiciel est fermé et propriétaire. Sans autorisation écrite
-préalable de l'auteur, il est strictement interdit de :
-- copier, redistribuer, publier ou sous-licencier le Logiciel (en tout ou partie) ;
-- vendre, louer, monétiser ou intégrer le Logiciel dans un produit ou service commercial ;
-- modifier, adapter, traduire ou créer des œuvres dérivées à partir du Logiciel ;
-- décompiler, désassembler, décoder ou procéder à toute forme de rétro-ingénierie
-  (reverse engineering) du Logiciel ou de ses binaires.
+2. Restrictions strictes :
+   Il est formellement interdit de :
+   - copier, redistribuer, publier ou sous-licencier le Logiciel sans accord écrit
+     préalable de l'auteur ;
+   - modifier, adapter, traduire, décompiler, désassembler ou pratiquer toute
+     ingénierie inverse sur le binaire du Logiciel ;
+   - vendre, louer, monétiser ou exploiter le Logiciel à des fins commerciales
+     sans contrat écrit préalable avec l'auteur.
 
-3. Propriété intellectuelle
-Tous les droits, titres et intérêts relatifs au Logiciel et à son code source
-demeurent la propriété exclusive de l'auteur (eminaux).
-
-4. Absence de garantie
-Le Logiciel est fourni « tel quel » (« AS IS »), sans garantie d'aucune sorte,
-expresse ou implicite. L'auteur ne pourra en aucun cas être tenu responsable des
-dommages directs ou indirects résultant de l'utilisation du Logiciel.
+3. Absence de garantie :
+   Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte. L'auteur
+   ne pourra en aucun cas être tenu responsable de tout dommage direct ou
+   indirect résultant de l'utilisation ou de l'impossibilité d'utiliser le Logiciel.

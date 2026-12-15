@@ -1,54 +1,33 @@
-# Upgrade — Assistant de bureau Linux (Ben 10)
+# Upgrade v0.3.0 — Assistant de bureau incarné (Distribution binaire)
 
-Un assistant de bureau IA pour Linux Mint / Ubuntu / Debian qui incarne le Mécamorphe Galvanique **Upgrade** :
-moteur physique 2D, voix transformée, wake word français local (Vosk), contrôle PC sécurisé par vision et pont vocal Discord.
+Application Linux native compilée (Nuitka C) incarnant le Mécamorphe Galvanique **Upgrade** :
+- Moteur physique 2D 60 FPS, rig vectoriel et calques SVG Ben 10 Classic.
+- Contrôle PC sécurisé par Vision (`mss` + Gemini Flash + `xdotool`) avec KillSwitch global `Échap` et détection `polkit`/`sudo`.
+- Écoute vocale locale française (`Hey Upgrade` via Vosk) et synthèse modulée (`edge-tts` + `ffmpeg`).
+- Pont vocal Discord réversible (`pactl`), radar système & réseau, coffre à fichiers et routines `/go`.
 
-> **Distribution binaire fermée (Freeware / Propriétaire)** : ce dépôt distribue uniquement l'installateur et les paquets binaires `.deb`. Le code source est fermé et propriétaire. L'utilisation personnelle est gratuite ; toute copie, modification, décompilation ou revente est interdite (voir [LICENSE](LICENSE)).
+> **Distribution binaire propriétaire (code source fermé)** — aucun code source `.py` n'est inclus.
 
-## Fonctionnalités clés
+## Installation
 
-- Avatar interactif avec moteur physique 2D (états, émotions, interactions tactiles, ancrage automatique sur la barre des tâches)
-- Sécurité intégrée : kill switch `Échap`, détection `polkit`/`sudo`, niveaux de confirmation
-- Wake word français local (« Hey Upgrade ») via Vosk (optionnel)
-- Contrôle PC par Vision et assistance IA (Gemini API ou Ollama local)
-- Pont audio Discord (micro virtuel PulseAudio / PipeWire)
-- Interface 100 % française
-
-## Installation simple (Linux Mint / Ubuntu / Debian 64 bits)
-
-### Option 1 — En une commande (`install.sh`)
+### Option 1 — Via le paquet `.deb` (Ubuntu / Linux Mint / Debian amd64)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/eminauxbjk-gif/upgrade-assistant-dist/main/install.sh | bash
+sudo apt install ./upgrade-assistant_0.3.0_amd64.deb
+upgrade-assistant
 ```
 
-Le script télécharge automatiquement le dernier paquet `.deb` depuis les **Releases** GitHub et l'installe avec ses dépendances système.
-
-### Option 2 — Téléchargement manuel du `.deb`
-
-1. Rendez-vous sur la page **[Releases](https://github.com/eminauxbjk-gif/upgrade-assistant-dist/releases/latest)** et téléchargez `upgrade-assistant_0.2.0_amd64.deb`.
-2. Installez le paquet dans un terminal :
+### Option 2 — Via le script `install.sh` (depuis les Releases)
 
 ```bash
-sudo apt install ./upgrade-assistant_0.2.0_amd64.deb
+chmod +x install.sh && ./install.sh
 ```
 
-## Lancement & Configuration
+## Configuration utilisateur
 
-- Lancez **Upgrade Assistant** depuis le menu Applications ou via un terminal :
-  ```bash
-  upgrade-assistant
-  ```
-- **Clé Gemini (optionnelle)** : pour activer l'IA cloud, créez ou éditez `~/.local/share/upgrade-assistant/.env` et ajoutez :
-  ```env
-  GEMINI_API_KEY=votre_cle_ici
-  ```
-- **Modèle vocal français Vosk (optionnel)** : placez le dossier `vosk-model-small-fr-0.22` dans `~/.local/share/upgrade-assistant/models/` pour activer « Hey Upgrade ».
-
-## Licence
-
-Logiciel propriétaire gratuit pour un usage personnel (**Tous droits réservés**).
-Toute reproduction, distribution non autorisée, modification, décompilation ou revente est strictement interdite. Consultez [LICENSE](LICENSE) pour les conditions complètes.
+Les données utilisateur restent stockées en local dans `~/.local/share/upgrade-assistant/` (ou `$UPGRADE_DATA_DIR`) :
+- `.env` : renseigner `GEMINI_API_KEY=...` (optionnel si Ollama local est actif).
+- `models/vosk-model-small-fr-0.22/` : modèle vocal français Vosk (optionnel).
 
 ---
 
