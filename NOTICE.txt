@@ -1,9 +1,51 @@
-NOTICE — MENTIONS LÉGALES & PROJET FAN
+NOTICE - Third-party components
+Upgrade Assistant (v0.1.1-beta) - Copyright (c) 2026 eminaux
 
-Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery
-ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires
-respectifs. Ce projet est une création personnelle à but non lucratif,
-distribué sans garantie.
+The binary distribution of Upgrade Assistant includes or invokes the
+following third-party components. Each is governed by its own license, which
+prevails over the proprietary LICENSE of the Software for that component.
 
-Code binaire et création logicielle : Copyright (c) 2026 eminaux // 2026.
-Tous droits réservés sur le logiciel compilé — voir LICENSE.
+-- Python runtime --
+- Python 3 (PSF License) - https://docs.python.org/3/license.html
+
+-- GUI --
+- PySide6 / Qt for Python (LGPL v3) - https://www.qt.io/licensing/open-source-lgpl-obligations
+  The full text of the LGPL v3 is available at:
+  https://www.gnu.org/licenses/lgpl-3.0.txt
+  You retain the right to obtain the PySide6 source code from its official
+  repository, and to relink the Software against a modified version of
+  PySide6 as permitted by the LGPL.
+
+-- AI and networking --
+- google-genai (Apache License 2.0) - https://github.com/googleapis/python-genai
+- python-dotenv (BSD 3-Clause) - https://github.com/theskumar/python-dotenv
+- edge-tts (LGPL v3) - https://github.com/rany2/edge-tts
+- mss (MIT) - https://github.com/BoboTiG/python-mss
+
+-- System and input --
+- python-xlib (LGPL v2.1) - https://github.com/python-xlib/python-xlib
+- pynput (LGPL v3) - https://github.com/moses-palmer/pynput
+- Pillow (HPND / PIL-style) - https://python-pillow.org/
+- sounddevice (MIT) - https://github.com/spatialaudio/python-sounddevice
+- psutil (BSD 3-Clause) - https://github.com/giampaolo/psutil
+- numpy (BSD 3-Clause) - https://numpy.org/
+
+-- Speech recognition (optional, downloaded separately) --
+- Vosk / vosk-model-small-fr-0.22 (Apache License 2.0) - https://alphacephei.com/vosk/
+
+-- External system tools invoked via subprocess (not bundled, installed via apt) --
+- xdotool (MIT)
+- wmctrl (GPL v2)
+- ffmpeg (LGPL / GPL depending on build)
+- pulseaudio-utils / pactl (LGPL)
+- playerctl (LGPL)
+- wpctl / pipewire (MIT / LGPL)
+
+-- Fan project notice --
+"Ben 10" and "Upgrade" are trademarks and characters owned by Cartoon Network /
+Warner Bros. Discovery / Man of Action. This project is an unofficial,
+fan-made homage, non-commercial, and not affiliated with those owners.
+
+This Software is proprietary (see LICENSE). The third-party licenses listed
+above apply to their respective components and prevail over the LICENSE for
+those components.

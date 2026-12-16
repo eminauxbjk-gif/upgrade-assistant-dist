@@ -1,43 +1,114 @@
 Copyright (c) 2026 eminaux. All rights reserved.
 
-LICENCE PROPRIÉTAIRE / FREEWARE — UPGRADE ASSISTANT (BINAIRE COMPILÉ)
+UPGRADE ASSISTANT - PROPRIETARY LICENSE
+Version 1.0 - Governed by French law
 
-1. Propriété intellectuelle :
-   Le logiciel « Upgrade » (ci-après « le Logiciel »), incluant le binaire compilé,
-   les ressources graphiques, les marques et la documentation associée, est la
-   propriété exclusive de eminaux. Le code source reste strictement confidentiel,
-   propriétaire, et n'est pas distribué.
+This license governs the use of the software "Upgrade Assistant" (the "Software"),
+distributed as compiled binary packages (.deb) and associated documentation
+(the "Distribution"). The source code of the Software is confidential and is
+NOT part of the Distribution.
 
-2. Octroi de licence (usage personnel uniquement) :
-   L'auteur accorde à l'utilisateur final un droit personnel, gratuit, non exclusif,
-   non transférable et révocable d'installer et d'utiliser le Logiciel compilé
-   à des fins strictement personnelles.
+---
+1. OWNERSHIP - SCOPE OF THE AUTHOR'S RIGHTS
+---
 
-3. Restrictions absolues :
-   Sauf autorisation écrite préalable et explicite de eminaux, il est
-   formellement interdit de :
-   - copier, cloner, republier, miroiter ou redistribuer le Logiciel sous quelque
-     forme que ce soit ;
-   - modifier, adapter, patcher, traduire ou créer des œuvres dérivées du Logiciel ;
-   - décompiler, désassembler, décoder, extraire le code ou pratiquer toute forme
-     de rétro-ingénierie sur le binaire du Logiciel ;
-   - vendre, louer, sous-licencier, monétiser ou exploiter le Logiciel à des fins
-     commerciales ou professionnelles (SaaS, prestation, intégration produit) ;
-   - utiliser le Logiciel, ses sorties binaires ou ses ressources pour entraîner,
-     affiner ou alimenter des modèles d'intelligence artificielle ou d'apprentissage
-     automatique.
+1.1. The author (eminaux, "the Author") is the sole copyright holder of the
+original work constituting the Software: its source code, architecture,
+algorithms, visual assets created by the Author, documentation, and the
+compiled binary form.
 
-4. Absence de garantie :
-   Le Logiciel est fourni « en l'état », sans garantie expresse ou implicite.
-   En aucun cas eminaux ne saurait être tenu responsable de tout dommage direct ou
-   indirect découlant de l'installation ou de l'utilisation du Logiciel.
+1.2. The Author's ownership does NOT extend to:
+   a) elements belonging to third parties, including the character "Upgrade"
+      and the "Ben 10" franchise (trademarks and visual designs owned by
+      Cartoon Network / Warner Bros. Discovery / Man of Action), used only
+      as an unofficial fan homage;
+   b) third-party libraries and components listed in NOTICE.txt, which remain
+      governed by their own licenses.
 
-5. Mention projet fan & marques tierces :
-   Projet fan non officiel, non affilié à Cartoon Network, Warner Bros. Discovery
-   ou Man of Action. "Ben 10" et "Upgrade" sont des marques de leurs propriétaires
-   respectifs. Ce projet est une création personnelle à but non lucratif,
-   distribué sans garantie.
+1.3. This Software is an unofficial, non-commercial fan project. It is not
+affiliated with, endorsed by, or sponsored by Cartoon Network, Warner Bros.
+Discovery, Man of Action, or any of their affiliates.
 
-6. Contact :
-   Pour toute demande de licence commerciale ou signalement : ouvrir une Issue
-   sur https://github.com/eminauxbjk-gif/upgrade-assistant-public/issues.
+---
+2. PERMITTED USE
+---
+
+The Author grants you a limited, non-exclusive, non-transferable, revocable
+license to install and use the compiled Software on your own machines, for
+your own personal use, free of charge.
+
+---
+3. RESTRICTIONS
+---
+
+You may NOT:
+   a) copy, reproduce, publish, or redistribute the Software, in whole or in
+      part, by any means;
+   b) modify, adapt, translate, or create derivative works of the Software;
+   c) decompile, disassemble, reverse engineer, or extract any part of the
+      Software, including its compiled bytecode or binary form, except to the
+      extent expressly permitted by section 7 for third-party components;
+   d) extract the source code from the binary packages by any means;
+   e) sell, rent, lease, sublicense, or commercially exploit the Software;
+   f) use the Software for commercial purposes, directly or indirectly,
+      without the Author's prior written permission;
+   g) use the Software, or any output produced by it, for the training of
+      machine learning or artificial intelligence models;
+   h) remove or alter any copyright notice, proprietary notice, or the
+      Author's signature ("eminaux // 2026") included in the Software.
+
+---
+4. NO WARRANTY
+---
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE AUTHOR SHALL NOT BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+THE SOFTWARE.
+
+---
+5. FAN PROJECT NOTICE
+---
+
+The visual identity of the assistant evokes the character "Upgrade" from the
+"Ben 10" animated series (2005). "Ben 10" and "Upgrade" are trademarks of
+their respective owners (Cartoon Network / Warner Bros. Discovery / Man of
+Action). This project is a personal, non-commercial, fan-made homage,
+distributed without warranty and without any affiliation with those owners.
+
+---
+6. APPLICABLE LAW AND JURISDICTION
+---
+
+This license is governed by French law (droit francais). Any dispute arising
+from the interpretation or execution of this license shall be submitted to
+the competent French courts.
+
+---
+7. THIRD-PARTY COMPONENTS
+---
+
+7.1. The Software incorporates or invokes third-party components distributed
+under their own licenses, listed in NOTICE.txt. In particular:
+   - PySide6 (Qt for Python), licensed under LGPL v3 - the LGPL rights of
+     the user (including the right to relink against a modified version of
+     the library) are preserved and prevail over section 3 for these
+     components;
+   - other components as listed in NOTICE.txt.
+
+7.2. For any LGPL-licensed component, the user retains the rights granted by
+the LGPL, including access to the component's source code from its official
+upstream project and the ability to substitute a modified version of that
+component, provided the user acts within the scope of the LGPL.
+
+7.3. Nothing in this license is intended to restrict the rights granted to
+you by the licenses of third-party components.
+
+---
+CONTACT
+---
+
+For any permission beyond this license (commercial license, redistribution
+authorization, etc.), open an Issue at:
+https://github.com/eminauxbjk-gif/upgrade-assistant-public/issues
