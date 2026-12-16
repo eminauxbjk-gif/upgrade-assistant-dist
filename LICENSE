@@ -14,7 +14,7 @@ NOT part of the Distribution.
 
 1.1. The author (eminaux, "the Author") is the sole copyright holder of the
 original work constituting the Software: its source code, architecture,
-algorithms, visual assets created by the Author, documentation, and the
+algorithms, visual assets created by the Author (subject to Section 1.2), documentation, and the
 compiled binary form.
 
 1.2. The Author's ownership does NOT extend to:
@@ -36,6 +36,8 @@ Discovery, Man of Action, or any of their affiliates.
 The Author grants you a limited, non-exclusive, non-transferable, revocable
 license to install and use the compiled Software on your own machines, for
 your own personal use, free of charge.
+
+This license terminates automatically if you breach any of its terms. Upon termination you must stop using the Software and delete all copies.
 
 ---
 3. RESTRICTIONS
@@ -61,7 +63,7 @@ You may NOT:
 4. NO WARRANTY
 ---
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+To the extent permitted by applicable law, THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
 FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE AUTHOR SHALL NOT BE
 LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
@@ -81,7 +83,7 @@ distributed without warranty and without any affiliation with those owners.
 6. APPLICABLE LAW AND JURISDICTION
 ---
 
-This license is governed by French law (droit francais). Any dispute arising
+This license is governed by French law (droit français). Any dispute arising
 from the interpretation or execution of this license shall be submitted to
 the competent French courts.
 
@@ -104,6 +106,11 @@ component, provided the user acts within the scope of the LGPL.
 
 7.3. Nothing in this license is intended to restrict the rights granted to
 you by the licenses of third-party components.
+
+7.4. The Software may connect to third-party online services (for example the
+Google Gemini API and Microsoft's text-to-speech service used by edge-tts).
+Your use of those services is governed by their own terms, and you are
+responsible for it, including for the API key you provide.
 
 ---
 CONTACT

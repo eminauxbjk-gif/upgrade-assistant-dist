@@ -37,16 +37,19 @@ Les données locales sont stockées dans `~/.local/share/upgrade-assistant/` (ou
 - `.env` : renseigner `GEMINI_API_KEY=...` (optionnel si Ollama local est actif).
 - `models/vosk-model-small-fr-0.22/` : modèle vocal français Vosk (optionnel).
 
-## Vie privée et données
+## Vie privée
+
+**Synthèse vocale :** le texte à prononcer est envoyé, via edge-tts, à un service en ligne de Microsoft.
+ et données
 
 - **Agent Vision** : lorsqu'il est déclenché, le module Vision capture l'écran et l'envoie à l'API **Google Gemini** pour analyser l'interface.
 - **Clé API personnelle** : l'utilisateur fournit sa propre clé `GEMINI_API_KEY` dans `~/.local/share/upgrade-assistant/.env` (aucune clé n'est fournie ou stockée par l'auteur).
-- **Contrôle souris / clavier** : les actions à l'écran passent par `xdotool`, protégées par des tiers de sécurité et un arrêt d'urgence global sur la touche `Échap`.
+- **Contrôle souris / clavier** : les actions à l'écran passent par `xdotool`, protégées par des niveaux de sécurité et un arrêt d'urgence global sur la touche `Échap`.
 - **Recommandation** : par sécurité, n'utilisez pas l'agent Vision sur des écrans contenant des mots de passe, données bancaires ou informations confidentielles sensibles.
 
 ## Licence, Contact & Mentions légales
 
-Distribué sous licence propriétaire stricte — voir [LICENSE](LICENSE) et [NOTICE.txt](NOTICE.txt).
+Distribué sous licence propriétaire stricte — voir [LICENSE (texte en anglais)](LICENSE) et [NOTICE.txt](NOTICE.txt).
 Usage personnel uniquement. Copie, modification, décompilation, rétro-ingénierie, redistribution, revente et entraînement d'IA interdits.
 
 Pour toute demande de licence commerciale ou signalement : ouvrir une Issue sur <https://github.com/eminauxbjk-gif/upgrade-assistant-public/issues>.
@@ -56,3 +59,6 @@ Pour toute demande de licence commerciale ou signalement : ouvrir une Issue sur 
 ---
 
     eminaux // 2026
+
+
+**Démarrage automatique :** l'installateur demande confirmation avant d'activer le démarrage automatique. L'option `--no-autostart` permet de l'installer sans démarrage automatique.
