@@ -9,6 +9,24 @@ BASE_URL="https://github.com/${REPO}/releases/latest/download"
 DEB_URL="${BASE_URL}/${DEB_NAME}"
 SUMS_URL="${BASE_URL}/SHA256SUMS.txt"
 
+NO_AUTOSTART=0
+for arg in "$@"; do
+  case "$arg" in
+    --no-autostart)
+      NO_AUTOSTART=1
+      ;;
+    -h|--help)
+      echo "Usage: $0 [--no-autostart]"
+      echo "  --no-autostart  N'active pas le démarrage automatique à l'ouverture de session."
+      exit 0
+      ;;
+    *)
+      echo "Option inconnue : $arg (utilisez --help pour l'aide)" >&2
+      exit 1
+      ;;
+  esac
+done
+
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
@@ -50,8 +68,18 @@ fi
 
 # Démarrage automatique de session utilisateur (~/.config/autostart)
 AUTOSTART_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/autostart"
-mkdir -p "$AUTOSTART_DIR"
-cat <<'EOF' > "${AUTOSTART_DIR}/upgrade-assistant.desktop"
+AUTOSTART_ENABLED=0
+if [[ "$NO_AUTOSTART" -eq 1 ]]; then
+  echo "Démarrage automatique désactivé (--no-autostart)"
+else
+  REPLY_AUTOSTART=""
+  if [[ -r /dev/tty ]]; then
+    read -r -p "Activer le démarrage automatique d'Upgrade à l'ouverture de session ? [o/N] " REPLY_AUTOSTART </dev/tty || true
+  fi
+  case "${REPLY_AUTOSTART,,}" in
+    o|oui|y|yes)
+      mkdir -p "$AUTOSTART_DIR"
+      cat <<'EOF' > "${AUTOSTART_DIR}/upgrade-assistant.desktop"
 [Desktop Entry]
 Type=Application
 Name=Upgrade
@@ -60,6 +88,14 @@ Exec=/usr/local/bin/upgrade-assistant
 Terminal=false
 X-GNOME-Autostart-enabled=true
 EOF
+      AUTOSTART_ENABLED=1
+      echo "Démarrage automatique activé (${AUTOSTART_DIR}/upgrade-assistant.desktop)"
+      ;;
+    *)
+      echo "Démarrage automatique non activé"
+      ;;
+  esac
+fi
 
 # Lancement détaché en arrière-plan si une session graphique est active
 if [[ -n "${DISPLAY:-}" || -n "${WAYLAND_DISPLAY:-}" ]]; then
@@ -67,4 +103,8 @@ if [[ -n "${DISPLAY:-}" || -n "${WAYLAND_DISPLAY:-}" ]]; then
   /usr/local/bin/upgrade-assistant || true
 fi
 
-echo "Installation terminée ! Upgrade démarrera automatiquement à chaque session graphique."
+if [[ "$AUTOSTART_ENABLED" -eq 1 ]]; then
+  echo "Installation terminée ! Upgrade démarrera automatiquement à chaque session graphique."
+else
+  echo "Installation terminée ! Lancez Upgrade via 'upgrade-assistant' ou le menu Applications."
+fi
